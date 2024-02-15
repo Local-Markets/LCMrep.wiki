@@ -1,2 +1,1 @@
-
-Introduction
+[Introduction](https://github.com/Local-Markets/LCMrep/wiki/1.1-Purpose)
