@@ -1,1 +1,0 @@
-![LocalmarketDominionModel](file:///C:/Users/Usuario/OneDrive/Escritorio/harvard%20course/Local%20Market%20(1).png)
