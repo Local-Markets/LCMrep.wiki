@@ -13,3 +13,7 @@
   ## [3.2. Functions](https://github.com/Local-Markets/LCMrep/wiki/3.2.-Functions)
   ## [3.3. Usability requirements](https://github.com/Local-Markets/LCMrep/wiki/3.3.-Usability-requirements)
   ## [3.4. Performance requirements](https://github.com/Local-Markets/LCMrep/wiki/3.4.-Performance-requirements)
+  ## [3.5. Logical database requirements](https://github.com/Local-Markets/LCMrep/wiki/3.5.-Logical-database-requirements)
+  ## [3.6. Design constraints](https://github.com/Local-Markets/LCMrep/wiki/3.6.-Design-constraints)
+# [4. Video](https://github.com/Local-Markets/LCMrep/wiki/4.-Video)
+# [5. Project management](https://github.com/Local-Markets/LCMrep/wiki/5.-Project-management)
