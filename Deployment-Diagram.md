@@ -1,1 +1,1 @@
-![diagrama](C:\Users\Usuario\OneDrive\Imágenes\deployment-diagram)
+![.](https://github.com/Local-Markets/LCMrep/blob/US001/PNGfiles/deployment-diagram.jpeg)
