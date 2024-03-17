@@ -17,3 +17,4 @@
   ## [3.6. Design constraints](https://github.com/Local-Markets/LCMrep/wiki/3.6.-Design-constraints)
 # [4. Video](https://github.com/Local-Markets/LCMrep/wiki/4.-Video)
 # [5. Project management](https://github.com/Local-Markets/LCMrep/wiki/5.-Project-management)
+# [Diagrams](https://github.com/Local-Markets/LCMrep/wiki/Diagrams)
