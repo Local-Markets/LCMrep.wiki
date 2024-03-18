@@ -3,3 +3,61 @@
 ## 1.1. Deployment Diagram
 
 ![.](https://github.com/Local-Markets/LCMrep/blob/US001/PNGfiles/deployment-diagram.jpeg)
+
+
+## 1.2. Component Diagram
+
+### UML Component Diagram
+
+![image](https://github.com/Local-Markets/LCMrep/assets/142354885/e72374c9-3efd-49f8-b149-8cc65ac09cbc)
+
+The diagram is a simplified visualization of the general components the backend will have. It shows how each system interacts with one another. Keep in mind there will be other functions and sub systems within each of these general components but this is just to showcase the overall structure of the system. 
+
+
+## 1.3. Data Model
+
+### Data persistence diagram (relational model)
+
+![](https://github.com/Local-Markets/LCMrep/assets/130711255/16ed03a6-1492-4a35-9cef-22c85510ac3c)
+
+
+This is the relational diagram of our project, a diagram which supports the structure of our database, which will be a database made in MySQL software. The realization of this diagram was done in GenMyModel, therefore, it is important to note that the program did not allow to establish 1 to 1 relationships between the different entities.
+
+On the other hand, our diagram explains in a very clear way which are the entities (classes) that we are considering for the realization of our project, at the same time we are establishing which are the attributes that are taken into account for each entity, some private and others public.
+
+Finally, it is important to clarify that this is the diagram that outlines the entire structure of our database, but even so this may change over time and the new needs that may arise.
+
+
+# 2. Mockups
+
+## Welcome view
+
+![bienvenido](https://github.com/Local-Markets/LCMrep/assets/130711255/7d013126-90ca-4db8-ba87-61bcd212aaa5)
+
+## Register view
+
+![register](https://github.com/Local-Markets/LCMrep/assets/130711255/882219a3-8187-4008-86b6-7e2eaff66203)
+
+## Community view
+
+![comunidad de verdad](https://github.com/Local-Markets/LCMrep/assets/130711255/90897ad7-04fa-46f9-877f-641848b28048)
+
+## Product entry view
+
+![product](https://github.com/Local-Markets/LCMrep/assets/130711255/6276d2f4-56f8-47a5-bd26-cbf4cd1fb7c1)
+
+## Seller view
+
+![vendedor](https://github.com/Local-Markets/LCMrep/assets/130711255/66c44c2b-89c8-4f77-8cf5-69fe188e7c25)
+
+
+# 3. Repository 
+
+
+# 4. Video
+
+* [Second Video](https://www.youtube.com/watch?v=4F7LGrum6uY&ab_channel=SantiagoBetancur)
+
+
+# 5. Project management 
+
