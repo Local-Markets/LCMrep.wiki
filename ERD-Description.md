@@ -1,11 +1,12 @@
-Descripción modelo relacional V1
+# Description relational model
 
-Local Market es un sitio web donde existen comunidades, los administradores del sitio web que tienen como atributos: id, nombre, correo y contraseña, podrán añadir, modificar o borrar estas comunidades, las cuales van a tener como atributos: id, nombre, ubicación, foto, cantidad de usuarios y de productos.
+Local Market is a web site where there are communities, the administrators of the web site that have as attributes: id, name, email and password, will be able to add, modify or delete these communities, which will have as attributes: id, name, location, photo, quantity of users and products.
 
-A su vez cada comunidad tiene asociado usuarios, los usuarios pueden ser compradores o vendedores. En general un usuario tiene como atributos: id, nombre, contraseña, correo, teléfono, opiniones sobre productos y un carrito de compras, donde pueden añadir o eliminar productos publicados en la misma o en una comunidad diferente.
+At the same time each community has associated users, users can be buyers or sellers. In general, a user has the following attributes: id, name, password, email, telephone, opinions about products and a shopping cart, where they can add or delete products published in the same or in a different community.
 
-Si el usuario es vendedor además tendrá asociado un permiso de venta, redes sociales, ubicación, lista de pedidos y una galería de productos asociado donde los vendedores podrán añadir, modificar o eliminar un producto, esta galería será la que se les muestre a los usuarios que hagan parte de una comunidad, un usuario puede estar en una o varias comunidades a la vez.
+If the user is a seller, he/she will also have associated a sales permission, social networks, location, order list and an associated product gallery where sellers can add, modify or delete a product, this gallery will be the one shown to users who are part of a community, a user can be in one or several communities at the same time.
 
-Los productos de cada comunidad tienen un id, nombre, precio, foto, descripción, calificación y galería de productos asociado.
+The products in each community have an id, name, price, photo, description, rating and associated product gallery.
 
-Las transacciones no se hacen directamente dentro del sitio, el sitio solo sirve como puente de comunicación entre el vendedor y el comprador, por lo general las transacciones se harán directa y físicamente entre los vendedores y compradores.
+Transactions are not made directly within the site, the site only serves as a communication bridge between the seller and the buyer, usually transactions will be made directly and physically between sellers and buyers.
+
