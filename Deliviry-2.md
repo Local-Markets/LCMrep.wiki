@@ -56,7 +56,7 @@ Finally, it is important to clarify that this is the diagram that outlines the e
 
 # 4. Video
 
-* [Second Video](https://www.youtube.com/watch?v=4F7LGrum6uY&ab_channel=SantiagoBetancur)
+* [Local Market Video](https://www.youtube.com/watch?v=4F7LGrum6uY&ab_channel=SantiagoBetancur)
 
 
 # 5. Project management 
