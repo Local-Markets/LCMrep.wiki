@@ -48,7 +48,7 @@ Finally, it is important to clarify that this is the diagram that outlines the e
 
 ## Seller view
 
-![vendedor](https://github.com/Local-Markets/LCMrep/assets/130711255/66c44c2b-89c8-4f77-8cf5-69fe188e7c25)
+![thiss](https://github.com/Local-Markets/LCMrep/assets/130711255/d75c9466-9397-47b8-b742-1692721da9a3)
 
 
 # 3. Repository 
