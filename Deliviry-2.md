@@ -53,7 +53,7 @@ Finally, it is important to clarify that this is the diagram that outlines the e
 
 # 3. Repository 
 
-## Link to the repository where the requested file is located:
+### Link to the repository where the requested file is located:
 
 * https://github.com/Local-Markets/LCMrep
 
