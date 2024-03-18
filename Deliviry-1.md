@@ -297,6 +297,7 @@ It is planned to include or provide direct access to sellers' social networks in
 * [First Video](https://www.youtube.com/watch?v=wsbrYyqHEvk&ab_channel=SantiagoBetancur)
 
 
+
 # Project management
 
 Last week we focused on the main process of the project, which is the most exhaustive planning of the project, and we took into account the prioritization of the needs and functionalities that the project should have, it was beneficial to work hand in hand with the user stories previously raised, to establish which needs were most important for the user to be able to work on them.
