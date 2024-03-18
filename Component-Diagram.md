@@ -1,3 +1,0 @@
-# UML Component Diagram
-![image](https://github.com/Local-Markets/LCMrep/assets/142354885/e72374c9-3efd-49f8-b149-8cc65ac09cbc)
-The diagram is a simplified visualization of the general components the backend will have. It shows how each system interacts with one another. Keep in mind there will be other functions and sub systems within each of these general components but this is just to showcase the overall structure of the system. 
