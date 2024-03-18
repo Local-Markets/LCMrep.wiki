@@ -1,1 +1,0 @@
-![.](https://github.com/Local-Markets/LCMrep/blob/US001/PNGfiles/deployment-diagram.jpeg)
