@@ -3,6 +3,11 @@
 ## 1.1. Deployment Diagram
 
 ![.](https://github.com/Local-Markets/LCMrep/blob/US001/PNGfiles/deployment-diagram.jpeg)
+The deployment diagram is meant to represent the physicality of our software solution. As can be seen in the image, the software can be divided into 2 parts: The client/pc and the server. We considered adding a modem to the diagram, but chose otherwise, as there is no specific type of modem and/or internet that you need to access LocalMarket.
+
+The client side of the deployment diagram consists of multiple execution environments, such as the operating system(Windows) and the browser(N/a). Through an HTTP connection with the server, the client side will constantly be reading the style.css file for all the HTML files that we'll be sending their way.
+
+The Server side contains the Django-made program, which we plan to store in the cloud alongside our relational DB. The connection between the DB and Django will be made using the ODBC protocol.
 
 
 ## 1.2. Component Diagram
@@ -11,7 +16,7 @@
 
 ![image](https://github.com/Local-Markets/LCMrep/assets/142354885/e72374c9-3efd-49f8-b149-8cc65ac09cbc)
 
-The diagram is a simplified visualization of the general components the backend will have. It shows how each system interacts with one another. Keep in mind there will be other functions and sub systems within each of these general components but this is just to showcase the overall structure of the system. 
+The diagram is a simplified visualization of the general components the backend will have. It shows how each system interacts with one another. Keep in mind there will be other functions and sub-systems within each of these general components but this is just to showcase the overall structure of the system. 
 
 
 ## 1.3. Data Model
