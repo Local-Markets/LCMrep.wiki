@@ -60,7 +60,8 @@ Finally, it is important to clarify that this is the diagram that outlines the e
 
 ### Link to the repository where the requested file is located:
 
-* https://github.com/Local-Markets/LCMrep/tree/US004
+* https://github.com/Local-Markets/LCMrep
+* Of note: the actual code is being stored in branch #US004.
 
 
 # 4. Video
