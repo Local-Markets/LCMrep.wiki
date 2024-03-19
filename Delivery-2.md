@@ -71,3 +71,18 @@ Finally, it is important to clarify that this is the diagram that outlines the e
 
 # 5. Project management 
 
+The work during the project development process has been fruitful because each of the team members have worked and we have focused on being responsible with the various activities that are part of our project, for this was of utmost importance to strengthen skills such as communication, punctuality, responsibility and teamwork.
+
+Throughout this second delivery we started directly with the architecture of the project and all the basic structure that it should have, for this we developed the diagrams requested that helped us to understand clearly and concisely all the fundamental elements to take into account in our project.
+
+From this delivery onwards, we have as a goal and objective to advance much more with the physical part of our project, develop the code in a more efficient and productive way to be able to advance more with the project and not allow us to delay with the pending work, for that reason we have investigated with more frequencies diverse technologies that would help us and facilitate us with the development of the work.
+
+We also have more responsibilities since we are entering a more advanced stage of software development where we have to allow the page to have main functionalities such as adding a product, visualizing a product and other functionalities that must be integrated to the platform.
+
+On the other hand, each of the team members has been assigned a functionality belonging to one of the most important of the project, which is the one they will work with during this process.
+
+Talking about the difficulties we have had, we have had some problems mainly with the organization and the time available for the development of the project due to other responsibilities either extracurricular or other university activities, and we are committed to be more organized in that aspect, but also each member is always at service and available to work or meet for issues related to the project.
+
+We have also had some more specific doubts in relation to the code of the project, since some of us are first timers, some concepts can still cause doubts for not having the complete skill in projects of this type, but we always have the desire to learn and improve to forge us as better developers.
+
+As best practices we consider holding casual meetings to talk, communicate changes in the project, problems by any of the members, etc.. in this way we get to get a comprehensive and more organized work based on mutual support.
