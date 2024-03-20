@@ -71,9 +71,6 @@ Finally, it is important to clarify that this is the diagram that outlines the e
 
 # 5. Project management 
 
-### Video retrospective:
-
-
 The work during the project development process has been fruitful because each of the team members have worked and we have focused on being responsible with the various activities that are part of our project, for this was of utmost importance to strengthen skills such as communication, punctuality, responsibility and teamwork.
 
 Throughout this second delivery we started directly with the architecture of the project and all the basic structure that it should have, for this we developed the diagrams requested that helped us to understand clearly and concisely all the fundamental elements to take into account in our project.
