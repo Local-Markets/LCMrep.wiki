@@ -11,6 +11,9 @@ The most notable changes were adding 2 new devices, representing the relational 
 
 ## 1.3. Data Model
 
+This diagram did not have any change with respect to the previous sprint, this is because it was validated and was accepted as a diagram that covers the necessary tables with which we are working for the project, those necessary for the realization of the different functionalities, it should be noted that this diagram was made in the GenMyModel tool which does not allow to establish relationships between entities of type 1 to 1, so we worked only with a relationship of 1 to many and many to many.
+
+
 ![ER Diagram](https://github.com/Local-Markets/LCMrep/assets/91969320/77279891-ffd8-4f44-b0e6-8a9cb9b6c1d3)
 
 # 2. Corporate Image
