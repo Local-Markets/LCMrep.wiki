@@ -37,7 +37,7 @@ We seek to bridge the gap between your local sellers and you.
 
 ## 5.1. Backlog
 
-## [It can be accessed here.](https://github.com/orgs/Local-Markets/projects/1/views/1)
+### [It can be accessed here.](https://github.com/orgs/Local-Markets/projects/1/views/1)
 
 
 ## 5.2. Weekly Meetings
