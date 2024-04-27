@@ -1,6 +1,8 @@
 # Delivery 3
 * ## Architecture and Data 
 > ### Deployment Diagram 
+The most notable changes were adding 2 new devices, representing the relational database made using MySQL and the connection to the OpenAI servers through an API key. The relational database contains many tables, but our buyer and seller tables are the two most important, which is why they are the only ones shown in the deployment diagram. The connection to the OpenAI server is done through an API key, and its purpose is to generate an image and send it back to the DJANGO application for later storage. Within the cloud server device, where we employ DJANGO as an executable environment, there were changes to the visual flow. We added multiple artifacts to represent the relationship between the different Python files, as well as the core DJANGO functionalities such as settings.py or urls.py. 
+
 ![Deployment Diagram](https://github.com/Local-Markets/LCMrep/assets/91969320/ae34724b-4310-441e-b328-b53a7afb98d6)
 > ### Component Diagram
 ![Component Diagram](https://github.com/Local-Markets/LCMrep/assets/91969320/43519d43-9d79-46c8-bcf3-3694fabd4f35)
