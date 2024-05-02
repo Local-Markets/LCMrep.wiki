@@ -7,6 +7,8 @@ The most notable changes were adding 2 new devices, representing the relational 
 ![Deployment Diagram](https://github.com/Local-Markets/LCMrep/assets/91969320/ae34724b-4310-441e-b328-b53a7afb98d6)
 ## 1.2. Component Diagram
 
+The updated component diagram introduces significant enhancements to enrich the software system's functionality. Key additions include "ChatGPT Integration" for advanced conversational features, "Payment Processing" for handling transactions within the product gallery, and a "Search Engine" to improve content discoverability. Additionally, a "Notification Service" manages alerts and a "Data Analytics" component is now integrated to analyze system-wide performance metrics. These changes aim to streamline operations and enhance user engagement across the platform.
+
 ![Component Diagram](https://github.com/Local-Markets/LCMrep/assets/91969320/43519d43-9d79-46c8-bcf3-3694fabd4f35)
 
 ## 1.3. Data Model
